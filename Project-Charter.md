@@ -21,6 +21,6 @@ Describe the specific "pain point" your chosen SME faces. Why do they need a Tel
 * Feature B (e.g., Multi-language support)
 
 ## 4. Technical Constraints
-* **Budget:** Less than $5,000.
+* **Budget:** Less than $0,0.
 * **Platform:** Telegram Bot API.
 * **Database:** Must support persistence for user sessions.
