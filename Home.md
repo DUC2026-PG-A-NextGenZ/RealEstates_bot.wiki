@@ -19,4 +19,4 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 | Student B | Lead Developer | Bot Logic and API Integration |
 | Student C | QA / Tester | Bug Hunting and User Feedback |
 | Student D | Bot Development | ⏳ Pending |
-| Student E | Testing & Deployment | ⏳ Pending |
+| KOEM POCH | Testing & Deployment | Test, Bug Fixing, and Final Report  |
