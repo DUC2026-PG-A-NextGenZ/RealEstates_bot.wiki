@@ -4,7 +4,7 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 The bot provides reply chat and detailed information about real estate agencies, including borey houses and land estates. It automatically asks buyers simple questions before connecting them to a real estate agent.
 ## 🚀 Quick Links
 * **Live Bot:** [@Realestate5_bot](https://t.me/Realestate5_bot)
-* **Project Board:** [ https://github.com/orgs/DUC2026-PG-A-NextGenZ/projects]
+* **Project Board:** https://github.com/orgs/DUC2026-PG-A-NextGenZ/projects
 * **Team Organization:** [Link to GitHub Org]
 
 ## 📋 Project Summary
