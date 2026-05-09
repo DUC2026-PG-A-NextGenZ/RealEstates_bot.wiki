@@ -18,3 +18,5 @@ The bot provides reply chat and detailed information about real estate agencies,
 | Student A | Project Manager | Planning, Wiki, and Issues |
 | Student B | Lead Developer | Bot Logic and API Integration |
 | Student C | QA / Tester | Bug Hunting and User Feedback |
+| Phase 3 | Bot Development | ⏳ Pending |
+| KOEM POCH | Testing & Deployment | Test, Bug Fixing, and Final Report |
