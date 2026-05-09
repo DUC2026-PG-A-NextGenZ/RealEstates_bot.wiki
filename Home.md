@@ -5,7 +5,7 @@ The bot provides reply chat and detailed information about real estate agencies,
 ## 🚀 Quick Links
 * **Live Bot:** [@Realestate5_bot](https://t.me/Realestate5_bot)
 * **Project Board:** https://github.com/orgs/DUC2026-PG-A-NextGenZ/projects
-* **Team Organization:** [Link to GitHub Org]
+* **Team Organization:** https://github.com/DUC2026-PG-A-NextGenZ
 
 ## 📋 Project Summary
 * **Selected Scenario:** [Insert Scenario Name, e.g., Bakong-Integrated Micro-Vendor]
