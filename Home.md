@@ -16,7 +16,7 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 | Name | Role | Primary Responsibility |
 | :--- | :--- | :--- |
 | Student A | Project Manager | Planning, Wiki, and Issues |
-| Student B | Lead Developer | Bot Logic and API Integration |
+| CHOEUR RATHANY | Lead Developer | Bot Logic and API Integration |
 | Student C | QA / Tester | Bug Hunting and User Feedback |
 | Student D | Bot Development | ⏳ Pending |
 | KOEM POCH | Testing & Deployment | Test, Bug Fixing, and Final Report  |
