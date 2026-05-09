@@ -1,9 +1,9 @@
 # [NextGenZ] - Project Dashboard
 
 Welcome to the official project documentation for our Telegram Bot solution. This bot is developed as part of the Software Project Development course (2026).
-
+The bot provides reply chat and detailed information about real estate agencies, including borey houses and land estates. It automatically asks buyers simple questions before connecting them to a real estate agent.
 ## 🚀 Quick Links
-* **Live Bot:** [t.me/YourBotHandle](https://t.me/YourBotHandle)
+* **Live Bot:** [@Realestate5_bot](https://t.me/Realestate5_bot)
 * **Project Board:** [Link to GitHub Project]
 * **Team Organization:** [Link to GitHub Org]
 
@@ -15,8 +15,6 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 ## 👥 The Team
 | Name | Role | Primary Responsibility |
 | :--- | :--- | :--- |
-| CHHAY UDOM | Project Manager | Planning, Wiki, and Issues |
-| CHOEUR RATHANY | Lead Developer | Bot Logic and API Integration |
+| Student A | Project Manager | Planning, Wiki, and Issues |
+| Student B | Lead Developer | Bot Logic and API Integration |
 | Student C | QA / Tester | Bug Hunting and User Feedback |
-| Student D | Bot Development | ⏳ Pending |
-| KOEM POCH | Testing & Deployment | Test, Bug Fixing, and Final Report  |
