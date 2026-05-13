@@ -1,7 +1,8 @@
 # Project Charter
 
 ## 1. Problem Statement
-Describe the specific "pain point" your chosen SME faces. Why do they need a Telegram bot instead of a website or app?
+Many real-estate SMEs currently manage customer inquiries manually through Facebook Messenger, Telegram chats, and phone calls. This creates several problems such as:
+
 
 ## 2. Project Objectives (SMART)
 * **Specific:** What exactly will the bot do?
