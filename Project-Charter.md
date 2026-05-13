@@ -199,3 +199,15 @@ The system must:
 * Available 24/7
 
 ## 7. Telegram Bot Commands
+
+|Command | Function|
+|-- | -- |
+/start | Start the bot
+/properties | View properties
+/search | Search property
+/contact | Contact agent
+/about | About company
+/help | Help menu
+/stop | Stop bot session
+
+
