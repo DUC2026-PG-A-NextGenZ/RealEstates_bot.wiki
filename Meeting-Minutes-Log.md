@@ -10,7 +10,7 @@
 
 * **Action Items:**
     * [Choeur Rathany] to finish the Wiki setup and update Kanban board backlog.
-    * [ Yin Seu] Project wiki-home page.
+    * [ Yean Seu] Project wiki-home page.
     * [ Sopheak] Project wiki-Project charter.
     * [ Koem Poch] Project wiki-Stakeholder Analysis. 
     * [Chhay Udom] Update project repository README file. 
