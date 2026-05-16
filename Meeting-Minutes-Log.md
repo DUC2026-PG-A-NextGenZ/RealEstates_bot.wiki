@@ -15,21 +15,21 @@
     * [ Koem Poch] Project wiki-Stakeholder Analysis. 
     * [Chhay Udom] Update project repository README file. 
 
-Week 6: [May 16th, 2026] – Project Realignment
+## Week 6: [May 16th, 2026] – Project Realignment
 
-Attending: [Pharino], [Yean Seu], [Sopheak], [Koem Poch], [Chhay Udom], [Choeur Rathany]
-Status: Phase 2 Audit
+* **Attending:** [Pharino], [Yin Seu], [Sopheak], [Koem Poch], [Chhay Udom], [Choeur Rathany]
+* **Status:** Phase 2 Audit
+* **Meeting Duration:** 2 hours (Telegram meeting)
 
-Decisions Made:
+### Decisions Made:
+1. Started development of the bot.
+2. Conducted initial testing.
+3. Updated the project Wiki.
+4. Conducted a 2-hour project meeting via Telegram.
 
-Started development of the bot.
-Conducted initial testing.
-Updated the project Wiki.
-
-Action Items:
-
-[Choeur Rathany] Finish Wiki setup and update Kanban board backlog.
-[Yin Seu] Complete Project Wiki – Home Page.
-[Sopheak] Continue bot development.
-[Koem Poch] Complete Project Wiki – Stakeholder Analysis.
-[Chhay Udom] Work on UX/UI integration and coordinate with Sopheak.
+### Action Items:
+* [Choeur Rathany] Finish Wiki setup and update Kanban board backlog.
+* [Yin Seu] Complete Project Wiki – Home Page.
+* [Sopheak] Continue bot development.
+* [Koem Poch] Complete Project Wiki – Stakeholder Analysis.
+* [Chhay Udom] Work on UX/UI integration and coordinate with Sopheak.
