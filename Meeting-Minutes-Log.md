@@ -17,7 +17,7 @@
 
 Week 6: [May 16th, 2026] – Project Realignment
 
-Attending: [Pharino], [Yin Seu], [Sopheak], [Koem Poch], [Chhay Udom], [Choeur Rathany]
+Attending: [Pharino], [Yean Seu], [Sopheak], [Koem Poch], [Chhay Udom], [Choeur Rathany]
 Status: Phase 2 Audit
 
 Decisions Made:
