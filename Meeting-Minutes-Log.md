@@ -1,7 +1,7 @@
 # Meeting Minutes Log
 
 ## Week 5: [May 9th, 2026] - Project Realignment
-* **Attending:** [Pharino], [Yin Seu], [ Sopheak], [Koem Poch], [Chhay Udom], [Choeur Rathany]
+* **Attending:** [Pharino], [Yean Seu], [ Sopheak], [Koem Poch], [Chhay Udom], [Choeur Rathany]
 * **Status:** Phase 2 Audit
 * **Decisions Made:**
     1. Selected the **Real Estate Bot** mockup.
@@ -17,7 +17,7 @@
 
 ## Week 6: [May 16th, 2026] – Project Realignment
 
-* **Attending:** [Pharino], [Yin Seu], [Sopheak], [Koem Poch], [Chhay Udom], [Choeur Rathany]
+* **Attending:** [Pharino], [yean Seu], [Sopheak], [Koem Poch], [Chhay Udom], [Choeur Rathany]
 * **Status:** Phase 2 Audit
 * **Meeting Duration:** 2 hours (Telegram meeting)
 
