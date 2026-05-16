@@ -8,7 +8,7 @@ The bot provides reply chat and detailed information about real estate agencies,
 * **Team Organization:** https://github.com/DUC2026-PG-A-NextGenZ
 
 ## 📋 Project Summary
-* **Selected Scenario:** [Insert Scenario Name, e.g., Bakong-Integrated Micro-Vendor]
+* **Selected Scenario:** [RealEstate Bot]
 * **Mission:** To solve [Main Problem] for [Target SME] using automated Telegram workflows.
 * **Tech Stack:** [Language] + [Database] + [Hosting Provider]
 
