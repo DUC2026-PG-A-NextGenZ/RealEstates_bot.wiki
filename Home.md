@@ -15,8 +15,8 @@ The bot provides reply chat and detailed information about real estate agencies,
 ## 👥 The Team
 | Name | Role | Primary Responsibility |
 | :--- | :--- | :--- |
-| Student A | Project Manager | Planning, Wiki, and Issues |
-| Student B | Lead Developer | Bot Logic and API Integration |
+| CHOEUR RATHANY | Project Manager | Planning, Wiki, and Issues |
+| CHHAY UDOM | Lead Developer | Bot Logic and API Integration |
 | KOEM POCH | QA / Tester | Bug Hunting and User Feedback |
-| Phase 3 | Bot Development | ⏳ Pending |
-| -------- | Testing & Deployment | Test, Bug Fixing, and Final Report |
+| KLOT SOPHEAK | Bot Development | ⏳ Pending |
+| CHHOY YEANSEU | Testing & Deployment | Test, Bug Fixing, and Final Report |
