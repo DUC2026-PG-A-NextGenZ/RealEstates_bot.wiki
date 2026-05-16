@@ -1,4 +1,4 @@
-# NextGenZ - Project Real_estates bot
+# NextGenZ - Project RealEstates bot
 
 Welcome to the official project documentation for our Telegram Bot solution. This bot is developed as part of the Software Project Development course (2026).
 The bot provides reply chat and detailed information about real estate agencies, including borey houses and land estates. It automatically asks buyers simple questions before connecting them to a real estate agent.
