@@ -24,3 +24,9 @@ Because of this, it becomes difficult for users to clearly understand the proper
 ### As a: Buyer5
 For me, the real estate features are already quite good overall. However, another important point is the language support. In Cambodia, there are many Chinese users and investors who are interested in real estate.
 It would be a great improvement if the system could also support the Chinese language. This could help attract more Chinese customers and make communication easier for users who are more comfortable using Chinese.
+
+
+### As a: Buyer6
+I would also like to suggest another improvement regarding the location selection feature in the Real Estate Telegram Bot. When users are asked to choose between properties in Phnom Penh or in the provinces, the options are still too general.
+For example, in Phnom Penh, the system does not clearly specify the exact areas or districts such as Chaom Chau, Tuol Kork, or other locations. The same issue happens with the provinces, where users can only choose “province” without seeing which specific provinces are available.
+I think it would be much more convenient if the bot could provide more detailed location options so users can search for properties more easily and accurately.
