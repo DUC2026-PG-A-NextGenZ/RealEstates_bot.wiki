@@ -10,7 +10,7 @@ May 23rd, 2026
 v1.0
 
 ---
-
+---
 # 1. Target User Personas
 
 ## 1.1 Persona: Seller
