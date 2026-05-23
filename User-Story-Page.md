@@ -11,14 +11,15 @@ v1.0
 
 ---
 
-
 # 1. Target User Personas
 
 ## 1.1 Persona: Seller
 
 ### As a Seller
 
-Hello! As a user, do you have any suggestions, feedback, or ideas for improving our Real Estate Telegram Bot? We would really appreciate your opinion to help us make the bot more useful and user-friendly for everyone. Thank you!
+Hello! As a user, do you have any suggestions, feedback, or ideas for improving our Real Estate Telegram Bot? We would really appreciate your opinion to 
+
+help us make the bot more useful and user-friendly for everyone. Thank you!
 
 ### Seller Background
 - Real estate agents
