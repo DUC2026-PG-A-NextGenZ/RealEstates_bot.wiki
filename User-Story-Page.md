@@ -13,13 +13,75 @@ v1.0
 
 # 1. Target User Personas
 
-## 1.1 Persona: Seller
+# 1.1 Persona: Seller
 
-### As a Seller
+## Seller1
 
-Hello! As a user, do you have any suggestions, feedback, or ideas for improving our Real Estate Telegram Bot? We would really appreciate your opinion to 
+### User Feedback
+As a property seller, I think the Telegram Bot is useful for promoting properties online. However, I would like the system to allow sellers to upload more property images because buyers often ask for additional photos before making a decision.
 
-help us make the bot more useful and user-friendly for everyone. Thank you!
+### Key Problems Identified
+- Limited property image uploads
+- Buyers request more visual information
+- Difficult to fully present property details
+
+### Suggested Improvements
+- Increase image upload limits
+- Support video uploads
+- Add image gallery management
+
+---
+
+## Seller2
+
+### User Feedback
+Sometimes it is difficult to manage multiple property listings at the same time. I would like the bot to provide a dashboard or management feature where sellers can easily edit, update, or remove property listings.
+
+### Key Problems Identified
+- Difficult listing management
+- No centralized seller dashboard
+- Time-consuming property updates
+
+### Suggested Improvements
+- Add seller management dashboard
+- Allow quick property editing
+- Add property status management
+
+---
+
+## Seller3
+
+### User Feedback
+I noticed that many buyers contact sellers at inappropriate times, including late at night. It would be helpful if the bot could support automatic replies or display seller availability hours.
+
+### Key Problems Identified
+- Buyers contact sellers outside working hours
+- Communication interruptions
+- Delayed responses
+
+### Suggested Improvements
+- Add auto-reply functionality
+- Display seller working hours
+- Add scheduled contact options
+
+---
+
+## Seller4
+
+### User Feedback
+I think the location feature should be improved for sellers as well. Sometimes it is difficult to explain the exact property location to buyers. Adding Google Maps integration would help sellers share accurate locations more easily.
+
+### Key Problems Identified
+- Difficult location sharing
+- Buyers cannot easily find properties
+- Lack of navigation support
+
+### Suggested Improvements
+- Add Google Maps integration
+- Support live location sharing
+- Add navigation links
+
+---
 
 ### Seller Background
 - Real estate agents
