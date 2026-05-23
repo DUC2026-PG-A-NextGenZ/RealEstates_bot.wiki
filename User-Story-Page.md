@@ -1,8 +1,10 @@
 ## Date: May 23th, 2026
 
+## 1.Persona: Seller
 ### As a: Seller
 Hello! As a user, do you have any suggestions, feedback, or ideas for improving our Real Estate Telegram Bot? We would really appreciate your opinion to help us make the bot more useful and user-friendly for everyone. Thank you!
 
+## 2.Persona: Buyer
 ### As a: Buyer1
 Based on my experience using the bot, I think the application is already quite good. However, I noticed that when searching for a house location, the bot does not provide a Google Maps link, which makes it difficult to find the exact place.
 In addition, contacting the agent can sometimes be inconvenient because they may not be available during non-working hours. It would be much better if the bot could directly provide the map location so users can easily visit the property by themselves.
