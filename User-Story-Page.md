@@ -22,3 +22,5 @@ Yes, I would also like to add another comment regarding the “View Details” s
 Because of this, it becomes difficult for users to clearly understand the property and decide whether they are interested or satisfied with it. I think adding more photos and detailed information would help users make decisions more easily and improve the overall user experience.
 
 ### As a: Buyer5
+For me, the real estate features are already quite good overall. However, another important point is the language support. In Cambodia, there are many Chinese users and investors who are interested in real estate.
+It would be a great improvement if the system could also support the Chinese language. This could help attract more Chinese customers and make communication easier for users who are more comfortable using Chinese.
