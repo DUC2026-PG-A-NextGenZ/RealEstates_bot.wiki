@@ -1,4 +1,4 @@
-Date: 23/05/2026
+## Date: May 23th, 2026
 
 ### As a: Seller
 Hello! As a user, do you have any suggestions, feedback, or ideas for improving our Real Estate Telegram Bot? We would really appreciate your opinion to help us make the bot more useful and user-friendly for everyone. Thank you!
@@ -12,3 +12,13 @@ Another point that should be improved is the contact process with the agent. Cur
 This process is quite inconvenient because when customers are interested in buying land or a house, they usually want to contact the agent immediately for faster communication. It would be much better if, after clicking the “Buy Now” or contact button, the agent’s phone number could be shown directly so users can call them right away.
 
 ### As a: Buyer3
+As a user of the Real Estate Bot, I have noticed some areas that still need improvement. One of the main issues is the property search feature, which is not always accurate or effective. Sometimes users cannot find the exact property they are looking for.
+I would like the search functionality to be improved because it can help users save time and make the overall experience more convenient and efficient.
+
+
+### As a: Buyer4
+Yes, I would also like to add another comment regarding the “View Details” section. When users open the detailed information of a house or apartment, there are usually too few photos provided.
+
+Because of this, it becomes difficult for users to clearly understand the property and decide whether they are interested or satisfied with it. I think adding more photos and detailed information would help users make decisions more easily and improve the overall user experience.
+
+### As a: Buyer5
