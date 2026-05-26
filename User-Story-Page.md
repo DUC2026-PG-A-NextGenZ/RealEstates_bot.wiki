@@ -260,8 +260,8 @@ The bot should support property comparisons so users can compare prices, locatio
 
 # 4. Functional Requirements Summary
 
-| Requirement ID | Feature Name | Priority |
-| --- | --- | --- |
+| Requirement ID | Feature Name | Priority | Other |
+| --- | --- | --- | --- |
 | REQ-01 | Google Maps Integration | High |
 | REQ-02 | Direct Agent Contact | High |
 | REQ-03 | Advanced Property Search | High |
