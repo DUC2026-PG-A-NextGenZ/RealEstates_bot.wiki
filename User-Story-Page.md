@@ -272,11 +272,11 @@ The bot should support property comparisons so users can compare prices, locatio
 | REQ-08 | Property Comparison System | Medium |  &#10060;   <!-- ❌ --> |
 | REQ-09 | Real-time Availability Status | Medium |  &#10060;   <!-- ❌ --> |
 | REQ-10 | Seller Property Dashboard | Medium | 
-| REQ-11 | Property Image & Video Upload | High |
+| REQ-11 | Property Image & Video Upload | High |​​  &#10060;   <!-- ❌ --> |
 | REQ-12 | Auto Reply & Working Hours | Medium |
 | REQ-13 | Property Status Management | Medium | &#10060;   <!-- ❌ --> |
 | REQ-14 | Seller Location Sharing | High | 
-| REQ-15 | Quick Property Editing | Medium |
+| REQ-15 | Quick Property Editing | Medium |   &#10060;   <!-- ❌ --> |
 ---
 
 # 5. Conclusion
