@@ -265,17 +265,17 @@ The bot should support property comparisons so users can compare prices, locatio
 | REQ-01 | Google Maps Integration | High | &#10004;   <!-- ✔ --> |
 | REQ-02 | Direct Agent Contact | High | &#10004;   <!-- ✔ --> |
 | REQ-03 | Advanced Property Search | High | &#10004;   <!-- ✔ --> |
-| REQ-04 | Multi-language Support | Medium |
-| REQ-05 | Detailed Property Gallery | Medium |
-| REQ-06 | District & Province Filtering | High |
-| REQ-07 | Favorite Property Feature | Medium |  &#10060;   <!-- ❌ --> |
+| REQ-04 | Multi-language Support | Medium |  &#10060;   <!-- ❌ --> |
+| REQ-05 | Detailed Property Gallery | Medium |  &#10004;   <!-- ✔ --> |
+| REQ-06 | District & Province Filtering | High |  &#10004;   <!-- ✔ --> |
+| REQ-07 | Favorite Property Feature | Medium |   &#10004;   <!-- ✔ --> |
 | REQ-08 | Property Comparison System | Medium |  &#10060;   <!-- ❌ --> |
 | REQ-09 | Real-time Availability Status | Medium |  &#10060;   <!-- ❌ --> |
-| REQ-10 | Seller Property Dashboard | Medium | 
+| REQ-10 | Seller Property Dashboard | Medium |  &#10060;   <!-- ❌ --> |
 | REQ-11 | Property Image & Video Upload | High |​​  &#10060;   <!-- ❌ --> |
-| REQ-12 | Auto Reply & Working Hours | Medium |
+| REQ-12 | Auto Reply & Working Hours | Medium |  &#10004;   <!-- ✔ --> |
 | REQ-13 | Property Status Management | Medium | &#10060;   <!-- ❌ --> |
-| REQ-14 | Seller Location Sharing | High | 
+| REQ-14 | Seller Location Sharing | High |  &#10060;   <!-- ❌ --> |
 | REQ-15 | Quick Property Editing | Medium |   &#10060;   <!-- ❌ --> |
 ---
 
