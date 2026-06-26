@@ -21,7 +21,5 @@
 - Search Property
 - My Favorites
 - Contact Agent
-</code></pre><p>Add your screenshot to the GitHub repository and reference it like this:</p><pre><code class="language-markdown">![Real Estate Telegram Bot](images/bot-interface.png)
-</code></pre></body></html><!--EndFragment-->
 </body>
 </html>
