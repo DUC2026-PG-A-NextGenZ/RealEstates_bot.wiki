@@ -7,7 +7,7 @@
 | Project | Real Estate Telegram Bot |
 | Platform | Telegram |
 | Backend | Node.js |
-| Database | MongoDB |
+| Database | PostgreSQL |
 | Development Environment | Local Machine |
 | Deployment Status | Not Hosted |
 | Testing Date | June 2026 |
