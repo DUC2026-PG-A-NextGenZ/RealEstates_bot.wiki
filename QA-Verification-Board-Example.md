@@ -6,7 +6,7 @@
 |------|-------------|
 | Project | Real Estate Telegram Bot |
 | Platform | Telegram |
-| Backend | Node.js |
+| Backend | Python |
 | Database | PostgreSQL |
 | Development Environment | Local Machine |
 | Deployment Status | Not Hosted |
